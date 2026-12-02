@@ -750,8 +750,17 @@ def moon_divider():
 
 
 def typing_banner(phrases, prompt="envy@veil:~$ "):
-    """A terminal line that types each phrase, holds it, then erases it."""
-    w, h, size = 1000, 64, 20
+    """A terminal line that types each phrase, holds it, then erases it.
+
+    Each phrase is set along its own path, and text past the end of a path isn't
+    drawn, so animating the path's length one character at a time types and erases
+    the phrase. (Animated clip paths, the obvious way, aren't applied by Safari and
+    other WebKit browsers, which then show every phrase on top of the others.)
+    textLength gives every character the same advance whatever monospace font the
+    viewer has, so the text, its path and the cursor stay in step. Viewers that
+    don't animate SVG show the first phrase, whole.
+    """
+    w, h, size, baseline = 1000, 64, 20, 39
     cw = size * 0.6  # monospace advance
     n = len(phrases)
     x_prompt = (w - (len(prompt) + max(len(p) for p in phrases)) * cw) / 2
@@ -767,20 +776,25 @@ def typing_banner(phrases, prompt="envy@veil:~$ "):
     times = ";".join(f"{t:.5f}" for t, _, _ in keys)
     dur = f"{n * 5}s"
 
-    clips, texts = [], []
+    def line(k):
+        """The baseline, long enough for k characters (a quarter more, so the k-th shows whole)."""
+        return f"M{x_text:.1f} {baseline}h{(k + 0.25) * cw if k else 0:.1f}"
+
+    paths, texts = [], []
     for i, phrase in enumerate(phrases):
-        widths = ";".join(f"{k * cw:.1f}" if j == i else "0" for _, j, k in keys)
-        clips.append(
-            f'<clipPath id="t{i}"><rect x="{x_text:.1f}" y="10" height="44" width="0">'
-            f'<animate attributeName="width" values="{widths}" keyTimes="{times}" dur="{dur}" calcMode="discrete" repeatCount="indefinite"/></rect></clipPath>'
+        values = ";".join(line(k) if j == i else line(0) for _, j, k in keys)
+        still = line(len(phrase)) if i == 0 else line(0)
+        paths.append(
+            f'<path id="t{i}" d="{still}">'
+            f'<animate attributeName="d" values="{values}" keyTimes="{times}" dur="{dur}" calcMode="discrete" repeatCount="indefinite"/></path>'
         )
-        texts.append(f'<text x="{x_text:.1f}" y="39" clip-path="url(#t{i})">{escape(phrase)}</text>')
+        texts.append(f'<text><textPath href="#t{i}" textLength="{len(phrase) * cw:.1f}">{escape(phrase)}</textPath></text>')
     cursor_x = ";".join(f"{x_text + k * cw:.1f}" for _, _, k in keys)
-    body = f"""    <defs>{''.join(clips)}</defs>
+    body = f"""    <defs>{''.join(paths)}</defs>
     <g {MONO} font-size="{size}">
-      <text x="{x_prompt:.1f}" y="39" fill="{PINK}">{escape(prompt)}</text>
+      <text x="{x_prompt:.1f}" y="{baseline}" textLength="{len(prompt.rstrip()) * cw:.1f}" fill="{PINK}">{escape(prompt)}</text>
       <g class="typed" fill="{INK}">{''.join(texts)}</g>
-      <text class="static" x="{x_text:.1f}" y="39" fill="{INK}">{escape(phrases[0])}</text>
+      <text class="static" x="{x_text:.1f}" y="{baseline}" textLength="{len(phrases[0]) * cw:.1f}" fill="{INK}">{escape(phrases[0])}</text>
     </g>
     <rect class="cur" x="{x_text:.1f}" y="22" width="{cw - 1:.1f}" height="23" fill="{CYAN}" opacity=".85">
       <animate attributeName="x" values="{cursor_x}" keyTimes="{times}" dur="{dur}" calcMode="discrete" repeatCount="indefinite"/>
