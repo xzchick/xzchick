@@ -32,7 +32,7 @@
 
 <p align="center">
   <a href="https://github.com/xzchick/envy-tools"><img src="./profile-assets/envy-project-envy-tools.svg" width="32.5%" alt="ENVY Tools: One app that finds, installs and updates every ENVY app on macOS, Windows and Linux. Verified installs." /></a>
-  <a href="https://github.com/xzchick/envy-terminal"><img src="./profile-assets/envy-project-envy-terminal.svg" width="32.5%" alt="ENVY Terminal: Local AI in your Terminal: fast and deep models, PDF search and research with sources you can check." /></a>
+  <a href="https://github.com/xzchick/envy-terminal"><img src="./profile-assets/envy-project-envy-terminal.svg" width="32.5%" alt="ENVY Terminal: Local AI in your Terminal: Qwen4 in fast and deep modes, PDF search and research with sources you can check." /></a>
   <a href="https://github.com/xzchick/envy-black-veil"><img src="./profile-assets/envy-project-envy-black-veil.svg" width="32.5%" alt="BLACK VEIL: My own Linux OS, v0.1.0 out now: AlmaLinux + KDE, themed end to end, encrypted, for PCs and Apple Silicon." /></a>
 </p>
 

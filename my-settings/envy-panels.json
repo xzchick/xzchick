@@ -72,7 +72,7 @@
       "icon": "terminal",
       "accent": "pink",
       "kicker": "LOCAL AI",
-      "blurb": "Local AI in your Terminal: fast and deep models, PDF search and research with sources you can check.",
+      "blurb": "Local AI in your Terminal: Qwen4 in fast and deep modes, PDF search and research with sources you can check.",
       "tags": [
         "ollama",
         "private",
@@ -372,25 +372,6 @@
         },
         {
           "label": "Real hardware"
-        }
-      ]
-    },
-    {
-      "name": "ENVY Terminal",
-      "goal": "v0.2: Qwen4 35B-A3B",
-      "status": "ACTIVE",
-      "accent": "pink",
-      "steps": [
-        {
-          "label": "Qwen4 in /fast and /deep",
-          "done": true
-        },
-        {
-          "label": "Setup checks Ollama 0.40.21",
-          "done": true
-        },
-        {
-          "label": "v0.2.0 release"
         }
       ]
     },
