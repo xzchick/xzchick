@@ -1,19 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="298" viewBox="0 0 1000 298" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430" role="img" aria-labelledby="title description">
   <title id="title">Working On</title>
-  <desc id="description">Working on: BLACK VEIL — v0.2: on real hardware (4 of 5 steps done); Suite v0.3 — depth and trust for every app (3 of 6 steps done).</desc>
+  <desc id="description">Working on: BLACK VEIL — v0.2: on real hardware (4 of 5 steps done); ENVY Terminal — v0.2: Qwen4 35B-A3B (2 of 3 steps done); Suite v0.3 — depth and trust for every app (3 of 6 steps done).</desc>
   <defs>
     <linearGradient id="edge"><stop stop-color="#ff3db4" stop-opacity=".55"/><stop offset=".5" stop-color="#ac8cff" stop-opacity=".2"/><stop offset="1" stop-color="#35e8ff" stop-opacity=".65"/></linearGradient>
     <linearGradient id="neon"><stop stop-color="#ff3db4"/><stop offset="1" stop-color="#35e8ff"/></linearGradient>
     <radialGradient id="cloud"><stop stop-color="#0d5666" stop-opacity=".45"/><stop offset="1" stop-color="#050713" stop-opacity="0"/></radialGradient>
     <radialGradient id="pink"><stop stop-color="#a71c7d" stop-opacity=".2"/><stop offset="1" stop-color="#050713" stop-opacity="0"/></radialGradient>
-    <clipPath id="clip"><rect x="1" y="1" width="998" height="296" rx="20"/></clipPath>
+    <clipPath id="clip"><rect x="1" y="1" width="998" height="428" rx="20"/></clipPath>
   </defs>
-  <style>.signal{animation:pulse 7s ease-in-out infinite}@keyframes pulse{0%,100%{opacity:.45}50%{opacity:.95}}.fill0{stroke-dasharray:1000;animation:fill 7s ease-out 0.0s infinite}.fill1{stroke-dasharray:1000;animation:fill 7s ease-out 0.8s infinite}@keyframes fill{0%{stroke-dashoffset:1000}45%,100%{stroke-dashoffset:0}}.now{animation:now 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes now{0%,100%{opacity:.1;transform:scale(.7)}50%{opacity:.45;transform:scale(1.25)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+  <style>.signal{animation:pulse 7s ease-in-out infinite}@keyframes pulse{0%,100%{opacity:.45}50%{opacity:.95}}.fill0{stroke-dasharray:1000;animation:fill 7s ease-out 0.0s infinite}.fill1{stroke-dasharray:1000;animation:fill 7s ease-out 0.8s infinite}.fill2{stroke-dasharray:1000;animation:fill 7s ease-out 1.6s infinite}@keyframes fill{0%{stroke-dashoffset:1000}45%,100%{stroke-dashoffset:0}}.now{animation:now 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes now{0%,100%{opacity:.1;transform:scale(.7)}50%{opacity:.45;transform:scale(1.25)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
   <g clip-path="url(#clip)">
-    <rect width="1000" height="298" fill="#050713"/>
-    <ellipse cx="920" cy="149" rx="260" ry="200" fill="url(#cloud)"/>
-    <ellipse cx="90" cy="288" rx="320" ry="210" fill="url(#pink)"/>
-    <g fill="#a8c7ed" opacity=".3"><circle cx="620" cy="26" r="1"/><circle cx="780" cy="274" r="1"/><circle cx="970" cy="43" r="1.2"/><circle cx="550" cy="280" r=".8"/></g>
+    <rect width="1000" height="430" fill="#050713"/>
+    <ellipse cx="920" cy="215" rx="260" ry="200" fill="url(#cloud)"/>
+    <ellipse cx="90" cy="420" rx="320" ry="210" fill="url(#pink)"/>
+    <g fill="#a8c7ed" opacity=".3"><circle cx="620" cy="26" r="1"/><circle cx="780" cy="406" r="1"/><circle cx="970" cy="43" r="1.2"/><circle cx="550" cy="412" r=".8"/></g>
     <g font-family="Arial, Helvetica, sans-serif">
       <text x="34" y="52" font-size="20" font-weight="700" fill="#f2f4ff">BLACK VEIL</text>
       <text x="170" y="52" font-size="14" fill="#b9c3df">v0.2: on real hardware</text>
@@ -29,20 +29,32 @@
     <circle cx="720" cy="90" r="8" fill="#ac8cff"/><path d="M716.5 90l2.4 2.6 4.6-5" fill="none" stroke="#050713" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text y="120" font-size="12.5" fill="#f2f4ff" opacity="1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif"><tspan x="720" dy="0">Own release</tspan><tspan x="720" dy="15">identity</tspan></text>
     <circle class="now" cx="940" cy="90" r="15" fill="#ac8cff" opacity=".25"/><circle cx="940" cy="90" r="8" fill="#050713" stroke="#ac8cff" stroke-width="2.5"/><text y="120" font-size="12.5" fill="#f2f4ff" opacity="1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif"><tspan x="940" dy="0">Real hardware</tspan></text>
     <g font-family="Arial, Helvetica, sans-serif">
-      <text x="34" y="184" font-size="20" font-weight="700" fill="#f2f4ff">Suite v0.3</text>
-      <text x="170" y="184" font-size="14" fill="#b9c3df">depth and trust for every app</text>
-      <rect x="895" y="167" width="71" height="24" rx="12" fill="none" stroke="#35e8ff" stroke-opacity=".65"/>
-      <text x="931" y="183" font-size="11" letter-spacing="1.2" font-weight="600" fill="#35e8ff" text-anchor="middle">ACTIVE</text>
-      <text x="966" y="276" font-size="12.5" fill="#b9c3df" text-anchor="end">3 of 6 done</text>
+      <text x="34" y="184" font-size="20" font-weight="700" fill="#f2f4ff">ENVY Terminal</text>
+      <text x="206" y="184" font-size="14" fill="#b9c3df">v0.2: Qwen4 35B-A3B</text>
+      <rect x="895" y="167" width="71" height="24" rx="12" fill="none" stroke="#ff3db4" stroke-opacity=".65"/>
+      <text x="931" y="183" font-size="11" letter-spacing="1.2" font-weight="600" fill="#ff3db4" text-anchor="middle">ACTIVE</text>
+      <text x="966" y="276" font-size="12.5" fill="#b9c3df" text-anchor="end">2 of 3 done</text>
     </g>
     <path d="M60 222H940" stroke="#1a1f3d" stroke-width="4" stroke-linecap="round"/>
-    <path class="fill1" d="M60 222H500" stroke="#35e8ff" stroke-width="4" stroke-linecap="round"/>
-    <circle cx="60" cy="222" r="8" fill="#35e8ff"/><path d="M56.5 222l2.4 2.6 4.6-5" fill="none" stroke="#050713" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text y="252" font-size="12.5" fill="#f2f4ff" opacity="1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif"><tspan x="60" dy="0">Signed releases</tspan></text>
-    <circle cx="236" cy="222" r="8" fill="#35e8ff"/><path d="M232.5 222l2.4 2.6 4.6-5" fill="none" stroke="#050713" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text y="252" font-size="12.5" fill="#f2f4ff" opacity="1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif"><tspan x="236" dy="0">SBOMs</tspan></text>
-    <circle cx="412" cy="222" r="8" fill="#35e8ff"/><path d="M408.5 222l2.4 2.6 4.6-5" fill="none" stroke="#050713" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text y="252" font-size="12.5" fill="#f2f4ff" opacity="1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif"><tspan x="412" dy="0">Hardening tests</tspan></text>
-    <circle class="now" cx="588" cy="222" r="15" fill="#35e8ff" opacity=".25"/><circle cx="588" cy="222" r="8" fill="#050713" stroke="#35e8ff" stroke-width="2.5"/><text y="252" font-size="12.5" fill="#f2f4ff" opacity="1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif"><tspan x="588" dy="0">Window parity</tspan><tspan x="588" dy="15">(5 of 11 apps)</tspan></text>
-    <circle cx="764" cy="222" r="7" fill="#050713" stroke="#b9c3df" stroke-opacity=".45" stroke-width="1.5"/><text y="252" font-size="12.5" fill="#b9c3df" opacity=".6" text-anchor="middle" font-family="Arial, Helvetica, sans-serif"><tspan x="764" dy="0">Accessibility</tspan><tspan x="764" dy="15">pass</tspan></text>
-    <circle cx="940" cy="222" r="7" fill="#050713" stroke="#b9c3df" stroke-opacity=".45" stroke-width="1.5"/><text y="252" font-size="12.5" fill="#b9c3df" opacity=".6" text-anchor="middle" font-family="Arial, Helvetica, sans-serif"><tspan x="940" dy="0">PyPI packages</tspan></text>
+    <path class="fill1" d="M60 222H720" stroke="#ff3db4" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="60" cy="222" r="8" fill="#ff3db4"/><path d="M56.5 222l2.4 2.6 4.6-5" fill="none" stroke="#050713" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text y="252" font-size="12.5" fill="#f2f4ff" opacity="1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif"><tspan x="60" dy="0">Qwen4 in /fast</tspan><tspan x="60" dy="15">and /deep</tspan></text>
+    <circle cx="500" cy="222" r="8" fill="#ff3db4"/><path d="M496.5 222l2.4 2.6 4.6-5" fill="none" stroke="#050713" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text y="252" font-size="12.5" fill="#f2f4ff" opacity="1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif"><tspan x="500" dy="0">Setup checks</tspan><tspan x="500" dy="15">Ollama 0.40.21</tspan></text>
+    <circle class="now" cx="940" cy="222" r="15" fill="#ff3db4" opacity=".25"/><circle cx="940" cy="222" r="8" fill="#050713" stroke="#ff3db4" stroke-width="2.5"/><text y="252" font-size="12.5" fill="#f2f4ff" opacity="1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif"><tspan x="940" dy="0">v0.2.0 release</tspan></text>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="34" y="316" font-size="20" font-weight="700" fill="#f2f4ff">Suite v0.3</text>
+      <text x="170" y="316" font-size="14" fill="#b9c3df">depth and trust for every app</text>
+      <rect x="895" y="299" width="71" height="24" rx="12" fill="none" stroke="#35e8ff" stroke-opacity=".65"/>
+      <text x="931" y="315" font-size="11" letter-spacing="1.2" font-weight="600" fill="#35e8ff" text-anchor="middle">ACTIVE</text>
+      <text x="966" y="408" font-size="12.5" fill="#b9c3df" text-anchor="end">3 of 6 done</text>
+    </g>
+    <path d="M60 354H940" stroke="#1a1f3d" stroke-width="4" stroke-linecap="round"/>
+    <path class="fill2" d="M60 354H500" stroke="#35e8ff" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="60" cy="354" r="8" fill="#35e8ff"/><path d="M56.5 354l2.4 2.6 4.6-5" fill="none" stroke="#050713" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text y="384" font-size="12.5" fill="#f2f4ff" opacity="1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif"><tspan x="60" dy="0">Signed releases</tspan></text>
+    <circle cx="236" cy="354" r="8" fill="#35e8ff"/><path d="M232.5 354l2.4 2.6 4.6-5" fill="none" stroke="#050713" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text y="384" font-size="12.5" fill="#f2f4ff" opacity="1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif"><tspan x="236" dy="0">SBOMs</tspan></text>
+    <circle cx="412" cy="354" r="8" fill="#35e8ff"/><path d="M408.5 354l2.4 2.6 4.6-5" fill="none" stroke="#050713" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text y="384" font-size="12.5" fill="#f2f4ff" opacity="1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif"><tspan x="412" dy="0">Hardening tests</tspan></text>
+    <circle class="now" cx="588" cy="354" r="15" fill="#35e8ff" opacity=".25"/><circle cx="588" cy="354" r="8" fill="#050713" stroke="#35e8ff" stroke-width="2.5"/><text y="384" font-size="12.5" fill="#f2f4ff" opacity="1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif"><tspan x="588" dy="0">Window parity</tspan><tspan x="588" dy="15">(5 of 11 apps)</tspan></text>
+    <circle cx="764" cy="354" r="7" fill="#050713" stroke="#b9c3df" stroke-opacity=".45" stroke-width="1.5"/><text y="384" font-size="12.5" fill="#b9c3df" opacity=".6" text-anchor="middle" font-family="Arial, Helvetica, sans-serif"><tspan x="764" dy="0">Accessibility</tspan><tspan x="764" dy="15">pass</tspan></text>
+    <circle cx="940" cy="354" r="7" fill="#050713" stroke="#b9c3df" stroke-opacity=".45" stroke-width="1.5"/><text y="384" font-size="12.5" fill="#b9c3df" opacity=".6" text-anchor="middle" font-family="Arial, Helvetica, sans-serif"><tspan x="940" dy="0">PyPI packages</tspan></text>
   </g>
-  <rect x=".75" y=".75" width="998.5" height="296.5" rx="20" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+  <rect x=".75" y=".75" width="998.5" height="428.5" rx="20" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
 </svg>

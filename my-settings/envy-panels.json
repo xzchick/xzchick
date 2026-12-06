@@ -376,6 +376,25 @@
       ]
     },
     {
+      "name": "ENVY Terminal",
+      "goal": "v0.2: Qwen4 35B-A3B",
+      "status": "ACTIVE",
+      "accent": "pink",
+      "steps": [
+        {
+          "label": "Qwen4 in /fast and /deep",
+          "done": true
+        },
+        {
+          "label": "Setup checks Ollama 0.40.21",
+          "done": true
+        },
+        {
+          "label": "v0.2.0 release"
+        }
+      ]
+    },
+    {
       "name": "Suite v0.3",
       "goal": "depth and trust for every app",
       "status": "ACTIVE",
